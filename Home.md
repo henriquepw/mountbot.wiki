@@ -13,5 +13,5 @@ Bem vindo a Wiki do projeto Chatbot Gamma Academy. Aqui estarão as informaçõe
 ## Documentação ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Gnome-system-help.svg/48px-Gnome-system-help.svg.png)
 (Informações especificas sobre determinadas ações)
 
-## 
+## What's inside?
 
