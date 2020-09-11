@@ -14,4 +14,6 @@ Bem vindo a Wiki do projeto Chatbot Gamma Academy. Aqui estarão as informaçõe
 (Informações especificas sobre determinadas ações)
 
 ## What's inside?
+(Informações sobre apis, frameworks, bibliotecas e qualquer outra coisa que foi utilizada e não foi criada pelos integrantes do projeto)
+
 
