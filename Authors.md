@@ -4,7 +4,7 @@
   <tr>
     <td align="center">
       <a href="http://github.com/felipefbs">
-        <img src="https://api.adorable.io/avatars/255/abott@adorable.png" height="auto" width="120" style="border-radius:50%">
+        <img src="https://api.adorable.io/avatars/255/abott@adorable.png" height="auto" width="120" style="border-radius:50%" border="10">
       </a>
       <h3>Yasmim do Nascimento Herculano</h3>
       <p>Desenvolvedor<br>Graduando em Telemática - IFPB</p>
