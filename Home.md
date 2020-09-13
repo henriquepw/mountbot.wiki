@@ -4,8 +4,8 @@ Bem vindo a Wiki do projeto Chatbot Gamma Academy. Aqui estarão as informaçõe
 
 ## Sobre o Chatbot Gamma Academy ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Im-jabber.svg/48px-Im-jabber.svg.png)
  - [Gamma Academy](https://github.com/henry-ns/chatbot-gama/wiki/Gama-Academy) - (Informações gerais sobre a Gamma)
- - Autores do projeto - (Informações gerais sobre os autores)
- - MountBot - (Informações sobre o funcionamento geral da solução)
+ - [Autores do projeto](https://github.com/henry-ns/chatbot-gama/wiki/Authors) - (Informações gerais sobre os autores)
+ - [MountBot](https://github.com/henry-ns/chatbot-gama/wiki/MountBot) - (Informações sobre o funcionamento geral da solução)
 
 ## Començando o projeto ![](http://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Emblem-question.svg/48px-Emblem-question.svg.png)
 (informações sobre como inicializar no nosso projeto)
