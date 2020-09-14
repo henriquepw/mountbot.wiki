@@ -1,3 +1,5 @@
+# MountBot wiki
+
 Welcome to **MountBot** wiki. Here you will find more info about the project.
 
 ## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Im-jabber.svg/48px-Im-jabber.svg.png) About 
