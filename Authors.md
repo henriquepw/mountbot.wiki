@@ -22,8 +22,8 @@
        </p>
     </td>
     <td align="center">
-      <a href="http://github.com/#">
-        <img src="https://api.adorable.io/avatars/255/abott@adorable.png" height="auto" width="120" style="border-radius:50%">
+      <a href="http://github.com/luccasaugusto">
+        <img src="https://avatars1.githubusercontent.com/u/10883331?s=460&u=f049367c5106ef1b8e3db3b3f6a0bf650c009298&v=4" height="auto" width="120" style="border-radius:50%">
       </a>
       <h3>Luccas Augusto da Cunha Silva</h3>
       <p>Desenvolvedor<br> 
@@ -31,7 +31,7 @@
           <img src="./assets/linkedin.png" height="auto" width="24" > 
           </img>
         </a>
-        <a href="http://github.com/#"> 
+        <a href="http://github.com/luccasaugusto"> 
           <img src="./assets/github.png" height="auto" width="24" > 
           </img>
         </a>
