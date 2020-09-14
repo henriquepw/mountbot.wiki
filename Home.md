@@ -8,12 +8,11 @@ Welcome to **MountBot** wiki. Here you will find more info about the project.
  - [MountBot](https://github.com/henry-ns/chatbot-gama/wiki/MountBot)
 
 ## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Emblem-question.svg/48px-Emblem-question.svg.png) Getting Started 
-(informações sobre como inicializar no nosso projeto)
+ - [AWS Web Ui](https://github.com/henry-ns/chatbot-gama/wiki/Getting-Started#aws-web-ui)
+ - [Amazon Lex](https://github.com/henry-ns/chatbot-gama/wiki/Getting-Started#amazon-lex)
+ - [Decision Flowchart](https://github.com/henry-ns/chatbot-gama/wiki/Getting-Started#decision-flowchart) 
 
-## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Gnome-system-help.svg/48px-Gnome-system-help.svg.png) Documentation
-(Informações especificas sobre determinadas ações)
 
 ## What's inside?
-(Informações sobre apis, frameworks, bibliotecas e qualquer outra coisa que foi utilizada e não foi criada pelos integrantes do projeto)
 
 
