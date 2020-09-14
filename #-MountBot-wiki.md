@@ -1,6 +1,4 @@
-# MountBot wiki
-
-Bem vindo a Wiki do projeto Chatbot Gamma Academy. Aqui estarão as informações gerais do projeto.
+Welcome to **MountBot** wiki. Here you will find more info about the project.
 
 ## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Im-jabber.svg/48px-Im-jabber.svg.png) About 
  - [Gamma Academy](https://github.com/henry-ns/chatbot-gama/wiki/Gama-Academy)
