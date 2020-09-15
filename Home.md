@@ -12,7 +12,3 @@ Welcome to **MountBot** wiki. Here you will find more info about the project.
  - [Amazon Lex](https://github.com/henry-ns/chatbot-gama/wiki/Getting-Started#amazon-lex)
  - [Decision Flowchart](https://github.com/henry-ns/chatbot-gama/wiki/Getting-Started#decision-flowchart) 
 
-
-## What's inside?
-
-
