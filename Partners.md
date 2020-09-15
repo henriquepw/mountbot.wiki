@@ -1,4 +1,3 @@
-# Partners
 This project was only carried out thanks to the support and tools that our partners offered.
 
 ## VTEX

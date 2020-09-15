@@ -1,5 +1,3 @@
-# Authors
-
 <table style="width:100%">
   <tr>
     <td align="center">

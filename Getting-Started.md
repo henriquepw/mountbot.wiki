@@ -1,5 +1,3 @@
-# Getting Started
-
 ## AWS Web Ui
 To develop this solution we follow up the [AWS Web Ui Guide](https://github.com/aws-samples/aws-lex-web-ui). So this way setup what we need to test and develop the front-end of our application. 
 
