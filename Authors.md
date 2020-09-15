@@ -5,13 +5,12 @@
     <td align="center">
       <a href="http://github.com/YasmimNascimentoH">
         <img 
-          src="https://avatars2.githubusercontent.com/u/32883731?s=460&u=19a2d2702b52eb7ce56c8695b173fe669271f6e7&v=4"
+          src="./assets/authors/yasmim.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
-      <h3>Yasmim do Nascimento Herculano</h3>
+      <h3>Yasmim do Nascimento</h3>
       <p>Desenvolvedor<br>
         <a href="https://www.linkedin.com/in/yasmimnascimentoh/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
@@ -27,13 +26,12 @@
     <td align="center">
       <a href="http://github.com/luccasaugusto">
         <img
-          src="https://avatars1.githubusercontent.com/u/10883331?s=460&u=f049367c5106ef1b8e3db3b3f6a0bf650c009298&v=4"
+          src="./assets/authors/luccas.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
-      <h3>Luccas Augusto da Cunha Silva</h3>
+      <h3>Luccas Augusto</h3>
       <p>Desenvolvedor<br> 
         <a href="https://www.linkedin.com/in/luccasaugusto/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
@@ -49,13 +47,12 @@
    <td align="center">
       <a href="http://github.com/ZekaCarvalho">
         <img 
-          src="https://avatars1.githubusercontent.com/u/6334338?s=460&u=874bc269e7476b940df2aabad748c424300f6a58&v=4"
+          src="./assets/authors/zeka.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
-      <h3>José Luiz Melo de Carvalho</h3>
+      <h3>José Luiz Melo</h3>
       <p>Desenvolvedor<br> 
         <a href="https://www.linkedin.com/in/zekacarvalho/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
@@ -73,13 +70,12 @@
     <td align="center">
       <a href="http://github.com/italoadler">
         <img 
-          src="https://avatars2.githubusercontent.com/u/619757?s=460&u=90cbc1cf03625445fb2c120fb954d2a2041dd4cc&v=4"
+          src="./assets/authors/italo.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
-      <h3>Italo Rodrigues Adler</h3>
+      <h3>Italo Adler</h3>
       <p>Desenvolvedor<br> 
         <a href="https://www.linkedin.com/in/italoadler/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
@@ -95,10 +91,9 @@
     <td align="center">
       <a href="http://github.com/henry-ns">
         <img 
-          src="https://avatars0.githubusercontent.com/u/16365204?s=460&  u=4c076068404dd2a42655c5b4dac977bcef7be34a&v=4"
+          src="./assets/authors/henrique.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
       <h3>Henrique Miranda</h3>
@@ -116,13 +111,12 @@
     <td align="center">
       <a href="http://github.com/gledson-ss">
         <img 
-          src="https://avatars0.githubusercontent.com/u/43425195?s=460&u=d3b90389df0dda3f8fb72a14857e217178e22b91&v=4"
+          src="./assets/authors/gledson.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
-      <h3>Gledson Santos de Souza</h3>
+      <h3>Gledson Santos</h3>
       <p>Desenvolvedor<br> 
         <a href="https://www.linkedin.com/in/gledson-santos-de-souza-abb096196/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
@@ -140,10 +134,9 @@
     <td align="center">
       <a href="http://github.com/G10van1">
         <img 
-          src="https://avatars2.githubusercontent.com/u/17678389?s=460&u=28ebae12f3c090fa2ed401a09ac82b29363bf77d&v=4"
+          src="./assets/authors/giovani.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
       <h3>Giovani Nardi</h3>
@@ -162,10 +155,9 @@
     <td align="center">
       <a href="http://github.com/felipefbs">
         <img 
-          src="https://avatars2.githubusercontent.com/u/34188166?s=460&u=cb0f8a8a1ffa0f849760231156bba2ab55eed2ac&v=4"
+          src="./assets/authors/felipe.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
       <h3>Felipe Ferreira</h3>
@@ -184,13 +176,12 @@
   <td align="center">
       <a href="http://github.com/deilsonmartins">
         <img 
-          src="https://avatars0.githubusercontent.com/u/45822038?s=460&u=cf029be94bf90a7f5101741c27a9f7343f9d0f22&v=4"
+          src="./assets/authors/deilson.png"
           height="120px"
           width="120px"
-          style="border-radius:50% ; border: 4px solid #018CAA"
         />
       </a>
-      <h3>Deilson Martins dos Santos</h3>
+      <h3>Deilson Martins</h3>
       <p>Desenvolvedor<br> 
         <a href="https://www.linkedin.com/in/deilson-martins/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
