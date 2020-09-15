@@ -2,23 +2,23 @@
 
 Welcome to **MountBot** wiki. Here you will find more info about the project.
 
-## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Im-jabber.svg/48px-Im-jabber.svg.png) About 
+## About :zap:
  - [Partners](./Partners)
  - [Project Authors](./Authors)
  - [About MountBot](./MountBot)
 
-## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Emblem-question.svg/48px-Emblem-question.svg.png) Getting Started 
+## Getting Started :bulb:
  - [AWS Web Ui](./Getting-Started#aws-web-ui)
  - [AWS Lex](./Getting-Started#amazon-lex)
  - [Decision Flowchart](./Getting-Started#decision-flowchart) 
 
-## Documentation
+## Documentation :memo:
  - [AWS Lex](./Documentation#aws-lex)
  - [MountBot Intents](./Documentation#mountbot-intents)
  - [Solution Architecture](./Documentation#solution-architecture)
  - [VTEX APIs](./Documentation#vtex-apis)
 
-## What's inside?
+## What's inside? :mag:
 A list of the APIs and Amazon Services utilized in our solution.
  - VTEX
    - [VTEX IO](https://vtex.io/)
