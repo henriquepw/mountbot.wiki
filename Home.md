@@ -13,10 +13,10 @@ Welcome to **MountBot** wiki. Here you will find more info about the project.
  - [Decision Flowchart](./Getting-Started#decision-flowchart) 
 
 ## Documentation
-[AWS Lex](./Documentation#aws-lex)
-[MountBot Intents](./Documentation#mountbot-intents)
-[Solution Architecture](./Documentation#solution-architecture)
-[VTEX APIs](./Documentation#vtex-apis)
+ - [AWS Lex](./Documentation#aws-lex)
+ - [MountBot Intents](./Documentation#mountbot-intents)
+ - [Solution Architecture](./Documentation#solution-architecture)
+ - [VTEX APIs](./Documentation#vtex-apis)
 
 ## What's inside?
 A list of the APIs and Amazon Services utilized in our solution.
