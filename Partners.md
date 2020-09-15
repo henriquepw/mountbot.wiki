@@ -14,4 +14,4 @@ This project was only carried out thanks to the support and tools that our partn
 
 ## AWS
 
-[AWS](https://aws.amazon.com/) is a platform for cloud computing services created by Amazon. Offering services such as computing, storage, analytics and several others. In this specific project some services were used with special focus on Amazon Lex, chatbot service.
+[AWS](https://aws.amazon.com/) is a platform for cloud computing services created by Amazon. Offering services such as computing, storage, analytics and several others. In this specific project some services were used with special focus on AWS Lex, chatbot service.
