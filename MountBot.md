@@ -1,4 +1,4 @@
-**MountBot** is an assistant that helps the customer to find their next computer. Whether for games, studies or work. And it works in a simple way. When talking to the user, **MountBot** identifies which products the customer wants and provides a link to the product.
+**MountBot** is an assistant that helps the customer to find their future computer. Whether for games, studies or work. Its operation is simple when talking to the user, **MountBot** identifies which products the customer wants and provides a link to the product.
 
 To start using our solution go to [Getting Started](./Getting-Started). If you wanna know more about made this bot go to [authors page](https://github.com/henry-ns/chatbot-gama/wiki/Authors).
 
