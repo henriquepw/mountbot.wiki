@@ -3,7 +3,7 @@
 Welcome to **MountBot** wiki. Here you will find more info about the project.
 
 ## ![](http://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Im-jabber.svg/48px-Im-jabber.svg.png) About 
- - [Gamma Academy](https://github.com/henry-ns/chatbot-gama/wiki/Gama-Academy)
+ - [Partners](https://github.com/henry-ns/chatbot-gama/wiki/Partners)
  - [Project Authors](https://github.com/henry-ns/chatbot-gama/wiki/Authors)
  - [About MountBot](https://github.com/henry-ns/chatbot-gama/wiki/MountBot)
 
