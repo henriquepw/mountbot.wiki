@@ -42,6 +42,18 @@ Each one leads to interactions with the user to ask things like what type of pro
  - I would like a set up the computer
  - show me how to set up my computer
 
-## [VTEX APIs](https://developers.vtex.com/reference/get-to-know-vtex-apis)
+Below are the possible paths a user can take during an interaction with the chatbot.
 
-VTEX offers several apis for integration with its virtual stores. To establish a connection with our computer store the **MountBot** has some AWS Lambda that calls the VTEX Search API.
+<img src="./assets/compact.png"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
+
+## Solution Architecture
+
+<img src="./assets/architectureOverview.png"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
+
+## VTEX APIs
+
+VTEX offers several [apis](https://developers.vtex.com/reference/get-to-know-vtex-apis) for integration with its virtual stores. To establish a connection with our computer store the **MountBot** has some AWS Lambda that calls the VTEX Search API.
