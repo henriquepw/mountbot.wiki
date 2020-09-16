@@ -48,6 +48,12 @@ Below are the possible paths a user can take during an interaction with the chat
      alt="Markdown Monster icon"
      style="float: left; margin-right: 10px;" />
 
+## Bot Examples
+
+![](./assets/mountBot.gif)
+![](./assets/searchBot.gif)
+
+
 ## Solution Architecture
 
 <img src="./assets/architectureOverview.png"
