@@ -48,11 +48,31 @@ Below are the possible paths a user can take during an interaction with the chat
      alt="Markdown Monster icon"
      style="float: left; margin-right: 10px;" />
 
+
+
 ## Bot Examples
 
 ![](./assets/mountBot.gif)
+
 ![](./assets/searchBot.gif)
 
+
+## Monthly cost table
+| Amazon Service         | Free Plan                           | Estimated by user access | Free User Limit | Unit cost                          | Cost of 1k users/month | Cost of 50k users/month | Cost of 100k users/month |
+| ---------------------- | ----------------------------------- | ------------------------ | --------------- | ---------------------------------- | ---------------------- | ----------------------- | ------------------------ |
+| Lex                    | 10k text requisitions per month*    | 10 requisitions          | 1.000           | 0,00075 USD                        | 7,50 USD               | 375,00 USD              | 750,00 USD               |
+| Lex                    | 10k voice requisitions per month*   | 10 requisitions          | 500             | 0,004 USD                          | 40,00 USD              | 2.000,00 USD            | 4.000,00 USD             |
+| Amazon Polly           | 5M characters per month*            | 300 characters           | 16.664          | 4 USD per million of characters    | 4,00 USD               | 60,00 USD               | 120,00 USD               |
+| Lambda                 | 1M requisitions per month           | 10 requisitions          | 100.000         | 0,00000020 USD                     | 0                      | 0                       | 0                        |
+| Lambda                 | 400k seconds of CPU Usage per month | 1 second                 | 400.000         | 0,0000002083 USD per 100ms (128MB) | 0                      | 0                       | 0                        |
+| Key Management Service | 20k requisitions per month          | 1                        | 20.000          | 0,000003 USD                       | 0                      | 0,15 USD                | 0,30 USD                 |
+| Cognito                | 50k MAUS per month                  | 1                        | 50.000          | 0,0055 USD                         | 0                      | 0                       | 550,00 USD               |
+| Cloud Front            | 2M requisitions per month*          | 10 requisitions          | 200.000         | 0,01 USD                           | 100,00 USD             | 500,00 USD              | 1.000,00 USD             |
+| Cloud Formation        | 1k requisitions per month           | 10 requisitions          | 100             | 0,0009 USD                         | 9,00 USD               | 450,00 USD              | 900,00 USD               |
+| Amazon S3              | 5GB*                                | -                        | -               | 0,0023 USD/GB                      | 0,0023 USD             | 0,115 USD               | 0,23 USD                 |
+|                        |                                     |                          |                 | Voice Total                        | 153,00 USD             | 3.310,26 USD            | 6.570,53 USD             |
+|                        |                                     |                          |                 | Chat Total                         | 116,50 USD             | 1.325,26 USD            | 3.200,53 USD             |
+*For the first year of usage
 
 ## Solution Architecture
 
