@@ -58,20 +58,136 @@ Below are the possible paths a user can take during an interaction with the chat
 
 
 ## Monthly cost table
-| Amazon Service         | Free Plan                           | Estimated by user access | Free User Limit | Unit cost                          | Cost of 1k users/month | Cost of 50k users/month | Cost of 100k users/month |
-| ---------------------- | ----------------------------------- | ------------------------ | --------------- | ---------------------------------- | ---------------------- | ----------------------- | ------------------------ |
-| Lex                    | 10k text requisitions per month*    | 10 requisitions          | 1.000           | 0,00075 USD                        | 7,50 USD               | 375,00 USD              | 750,00 USD               |
-| Lex                    | 10k voice requisitions per month*   | 10 requisitions          | 500             | 0,004 USD                          | 40,00 USD              | 2.000,00 USD            | 4.000,00 USD             |
-| Amazon Polly           | 5M characters per month*            | 300 characters           | 16.664          | 4 USD per million of characters    | 4,00 USD               | 60,00 USD               | 120,00 USD               |
-| Lambda                 | 1M requisitions per month           | 10 requisitions          | 100.000         | 0,00000020 USD                     | 0                      | 0                       | 0                        |
-| Lambda                 | 400k seconds of CPU Usage per month | 1 second                 | 400.000         | 0,0000002083 USD per 100ms (128MB) | 0                      | 0                       | 0                        |
-| Key Management Service | 20k requisitions per month          | 1                        | 20.000          | 0,000003 USD                       | 0                      | 0,15 USD                | 0,30 USD                 |
-| Cognito                | 50k MAUS per month                  | 1                        | 50.000          | 0,0055 USD                         | 0                      | 0                       | 550,00 USD               |
-| Cloud Front            | 2M requisitions per month*          | 10 requisitions          | 200.000         | 0,01 USD                           | 100,00 USD             | 500,00 USD              | 1.000,00 USD             |
-| Cloud Formation        | 1k requisitions per month           | 10 requisitions          | 100             | 0,0009 USD                         | 9,00 USD               | 450,00 USD              | 900,00 USD               |
-| Amazon S3              | 5GB*                                | -                        | -               | 0,0023 USD/GB                      | 0,0023 USD             | 0,115 USD               | 0,23 USD                 |
-|                        |                                     |                          |                 | Voice Total                        | 153,00 USD             | 3.310,26 USD            | 6.570,53 USD             |
-|                        |                                     |                          |                 | Chat Total                         | 116,50 USD             | 1.325,26 USD            | 3.200,53 USD             |
+<table>
+  <thead>
+    <tr>
+      <th>Amazon Service</th>
+      <th>Free Plan</th>
+      <th>Estimated by user access</th>
+      <th>Free User Limit</th>
+      <th>Unit cost</th>
+      <th>Cost of 1k users/month</th>
+      <th>Cost of 50k users/month</th>
+      <th>Cost of 100k users/month</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lex</td>
+      <td>10k text requisitions per month*</td>
+      <td>10 requisitions</td>
+      <td>1.000</td>
+      <td>0,00075 USD</td>
+      <td>7,50 USD</td>
+      <td>375,00 USD</td>
+      <td>750,00 USD</td>
+    </tr>
+    <tr>
+      <td>Lex</td>
+      <td>10k voice requisitions per month*</td>
+      <td>10 requisitions</td>
+      <td>500</td>
+      <td>0,004 USD</td>
+      <td>40,00 USD</td>
+      <td>2.000,00 USD</td>
+      <td>4.000,00 USD</td>
+    </tr>
+    <tr>
+      <td>Amazon Polly</td>
+      <td>5M characters per month*</td>
+      <td>300 characters</td>
+      <td>16.664</td>
+      <td>4 USD per million of characters</td>
+      <td>4,00 USD</td>
+      <td>60,00 USD</td>
+      <td>120,00 USD</td>
+    </tr>
+    <tr>
+      <td>Lambda</td>
+      <td>1M requisitions per month</td>
+      <td>10 requisitions</td>
+      <td>100.000</td>
+      <td>0,00000020 USD</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Lambda</td>
+      <td>400k seconds of CPU Usage per month</td>
+      <td>1 second</td>
+      <td>400.000</td>
+      <td>0,0000002083 USD per 100ms (128MB)</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Key Management Service</td>
+      <td>20k requisitions per month</td>
+      <td>1</td>
+      <td>20.000</td>
+      <td>0,000003 USD</td>
+      <td>0</td>
+      <td>0,15 USD</td>
+      <td>0,30 USD</td>
+    </tr>
+    <tr>
+      <td>Cognito</td>
+      <td>50k MAUS per month</td>
+      <td>1</td>
+      <td>50.000</td>
+      <td>0,0055 USD</td>
+      <td>0</td>
+      <td>0</td>
+      <td>550,00 USD</td>
+    </tr>
+    <tr>
+      <td>Cloud Front</td>
+      <td>2M requisitions per month*</td>
+      <td>10 requisitions</td>
+      <td>200.000</td>
+      <td>0,01 USD</td>
+      <td>100,00 USD</td>
+      <td>500,00 USD</td>
+      <td>1.000,00 USD</td>
+    </tr>
+    <tr>
+      <td>Cloud Formation</td>
+      <td>1k requisitions per month</td>
+      <td>10 requisitions</td>
+      <td>100</td>
+      <td>0,0009 USD</td>
+      <td>9,00 USD</td>
+      <td>450,00 USD</td>
+      <td>900,00 USD</td>
+    </tr>
+    <tr>
+      <td>Amazon S3</td>
+      <td>5GB*</td>
+      <td>-</td>
+      <td>-</td>
+      <td>0,0023 USD/GB</td>
+      <td>0,0023 USD</td>
+      <td>0,115 USD</td>
+      <td>0,23 USD</td>
+    </tr>
+    <tr>
+      <th colspan="5">Voice Total</th>
+      <td>153,00 USD</td>
+      <td>3.310,26 USD</td>
+      <td>6.570,53 USD</td>
+    </tr>
+    <tr>
+      <th colspan="5">Chat Total</th>
+      <td>116,50 USD</td>
+      <td>1.325,26 USD</td>
+      <td>3.200,53 USD</td>
+    </tr>
+  </tbody>
+</table>
+
+
 *For the first year of usage
 
 ## Solution Architecture
