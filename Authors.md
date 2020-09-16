@@ -9,7 +9,7 @@
         />
       </a>
       <h3>Yasmim do Nascimento</h3>
-      <p>Desenvolvedor<br>
+      <p>AWS Squad<br>
         <a href="https://www.linkedin.com/in/yasmimnascimentoh/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -30,7 +30,7 @@
         />
       </a>
       <h3>Luccas Augusto</h3>
-      <p>Desenvolvedor<br> 
+      <p>Business Analyst<br> 
         <a href="https://www.linkedin.com/in/luccasaugusto/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -51,7 +51,7 @@
         />
       </a>
       <h3>José Luiz Melo</h3>
-      <p>Desenvolvedor<br> 
+      <p>VTEX IO Squad<br> 
         <a href="https://www.linkedin.com/in/zekacarvalho/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -74,7 +74,7 @@
         />
       </a>
       <h3>Italo Adler</h3>
-      <p>Desenvolvedor<br> 
+      <p>AWS/VTEX IO Squad<br> 
         <a href="https://www.linkedin.com/in/italoadler/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -95,7 +95,7 @@
         />
       </a>
       <h3>Henrique Miranda</h3>
-      <p>Desenvolvedor<br> 
+      <p>Front-end Squad<br> 
       <a href="https://www.linkedin.com/in/henry-ns/ "> 
         <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
       </a>
@@ -115,7 +115,7 @@
         />
       </a>
       <h3>Gledson Santos</h3>
-      <p>Desenvolvedor<br> 
+      <p>Front-end Squad<br> 
         <a href="https://www.linkedin.com/in/gledson-santos-de-souza-abb096196/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -138,7 +138,7 @@
         />
       </a>
       <h3>Giovani Nardi</h3>
-      <p>Desenvolvedor<br> 
+      <p>AWS Squad<br> 
         <a href="https://www.linkedin.com/in/giovani-nardi/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -159,7 +159,7 @@
         />
       </a>
       <h3>Felipe Ferreira</h3>
-      <p>Desenvolvedor<br> 
+      <p>Documentation Role<br> 
         <a href="https://www.linkedin.com/in/felipefbs/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
@@ -180,7 +180,7 @@
         />
       </a>
       <h3>Deilson Martins</h3>
-      <p>Desenvolvedor<br> 
+      <p>AWS Squad<br> 
         <a href="https://www.linkedin.com/in/deilson-martins/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
