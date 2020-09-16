@@ -16,6 +16,8 @@ Welcome to **MountBot** wiki. Here you will find more info about the project.
  - [AWS Lex](./Documentation#aws-lex)
  - [MountBot Intents](./Documentation#mountbot-intents)
  - [Solution Architecture](./Documentation#solution-architecture)
+ - [Bot Examples](./Documentation#bot-examples)
+ - [Monthly cost table](./Documentation#monthly-cost-table)
  - [VTEX APIs](./Documentation#vtex-apis)
 
 ## What's inside? :mag:
