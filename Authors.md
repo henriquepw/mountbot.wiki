@@ -9,7 +9,7 @@
         />
       </a>
       <h3>Yasmim do Nascimento</h3>
-      <p>AWS Role<br>
+      <p>AWS Solutions Architect<br>
         <a href="https://www.linkedin.com/in/yasmimnascimentoh/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
