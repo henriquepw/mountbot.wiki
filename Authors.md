@@ -180,7 +180,7 @@
         />
       </a>
       <h3>Deilson Martins</h3>
-      <p>AWS Role<br> 
+      <p>AWS Solutions Architect<br> 
         <a href="https://www.linkedin.com/in/deilson-martins/ "> 
           <img src="./assets/linkedin.svg" height="auto" width="24" />&nbsp;&nbsp;
         </a>
