@@ -13,6 +13,7 @@ There was built some `Intents` in this application.
  - Finally
  - MountComputer
  - RecommendNotebook
+ - BuySeparateProducts
  - LinkProduct
 
 Each one leads to interactions with the user to ask things like what type of profile he/she has what computer pieces does he/she want. The following phrases are entries that we use to power the AWS Lex natural language comprehension engine.
