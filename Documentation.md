@@ -13,8 +13,8 @@ There was built some `Intents` in this application.
  - Finally
  - MountComputer
  - RecommendNotebook
- - EvaluationNegative
- - EvaluationPositive
+ - BuySeparateProducts
+ - LinkProduct
 
 Each one leads to interactions with the user to ask things like what type of profile he/she has what computer pieces does he/she want. The following phrases are entries that we use to power the AWS Lex natural language comprehension engine.
   
@@ -191,6 +191,10 @@ Below are the possible paths a user can take during an interaction with the chat
 *For the first year of usage
 
 ## Solution Architecture
+
+<img src="./assets/architectureOverview.png"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
 
 <img src="./assets/architectureOverview.png"
      alt="Markdown Monster icon"
