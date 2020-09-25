@@ -83,26 +83,6 @@ Below are the possible paths a user can take during an interaction with the chat
       <td>750,00 USD</td>
     </tr>
     <tr>
-      <td>Lex</td>
-      <td>10k voice requisitions per month*</td>
-      <td>10 requisitions</td>
-      <td>500</td>
-      <td>0,004 USD</td>
-      <td>40,00 USD</td>
-      <td>2.000,00 USD</td>
-      <td>4.000,00 USD</td>
-    </tr>
-    <tr>
-      <td>Amazon Polly</td>
-      <td>5M characters per month*</td>
-      <td>300 characters</td>
-      <td>16.664</td>
-      <td>4 USD per million of characters</td>
-      <td>4,00 USD</td>
-      <td>60,00 USD</td>
-      <td>120,00 USD</td>
-    </tr>
-    <tr>
       <td>Lambda</td>
       <td>1M requisitions per month</td>
       <td>10 requisitions</td>
@@ -143,46 +123,20 @@ Below are the possible paths a user can take during an interaction with the chat
       <td>550,00 USD</td>
     </tr>
     <tr>
-      <td>Cloud Front</td>
-      <td>2M requisitions per month*</td>
-      <td>10 requisitions</td>
-      <td>200.000</td>
-      <td>0,01 USD</td>
-      <td>100,00 USD</td>
-      <td>500,00 USD</td>
-      <td>1.000,00 USD</td>
-    </tr>
-    <tr>
-      <td>Cloud Formation</td>
-      <td>1k requisitions per month</td>
-      <td>10 requisitions</td>
+      <td>Kommunicate</td>
+      <td>100 Users per month</td>
+      <td>-</td>
       <td>100</td>
-      <td>0,0009 USD</td>
-      <td>9,00 USD</td>
-      <td>450,00 USD</td>
-      <td>900,00 USD</td>
-    </tr>
-    <tr>
-      <td>Amazon S3</td>
-      <td>5GB*</td>
-      <td>-</td>
-      <td>-</td>
-      <td>0,0023 USD/GB</td>
-      <td>0,0023 USD</td>
-      <td>0,115 USD</td>
-      <td>0,23 USD</td>
+      <td>0,0023 USD/GB USD</td>
+      <td>20,00 USD</td>
+      <td>50,00 USD</td>
+      <td>80,00 USD</td>
     </tr>
     <tr>
       <th colspan="5">Voice Total</th>
-      <td>153,00 USD</td>
-      <td>3.310,26 USD</td>
-      <td>6.570,53 USD</td>
-    </tr>
-    <tr>
-      <th colspan="5">Chat Total</th>
-      <td>116,50 USD</td>
-      <td>1.325,26 USD</td>
-      <td>3.200,53 USD</td>
+      <td>27,50 USD</td>
+      <td>425,15 USD</td>
+      <td>1.380,30 USD</td>
     </tr>
   </tbody>
 </table>
